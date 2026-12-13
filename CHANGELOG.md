@@ -2,10 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## [1.0.7](https://github.com/dsuurlant/response2schema/tree/1.0.7) (2026-12-13)
+
+### Added
+- Added .mailmap to unify author identities in git history
 
 ### Security
-- Bumped `symfony/yaml` to v7.4.26 (security fix, min. fixed version 7.4.18)
+- Bumped `symfony/yaml` to v7.4.26 to fix CVE-2026-109413 (unbounded recursion in the YAML inline lexer)
 
 ## [1.0.6](https://github.com/dsuurlant/response2schema/tree/1.0.6) (2026-05-29)
 
