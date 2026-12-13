@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+### Security
+- Bumped `symfony/yaml` to v7.4.26 (security fix, min. fixed version 7.4.18)
+
 ## [1.0.6](https://github.com/dsuurlant/response2schema/tree/1.0.6) (2026-05-29)
 
 ### Changed
